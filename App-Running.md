@@ -6,4 +6,6 @@ Servlet Code :
 
 Servlet Running:
 
+![](https://github.com/mkodali37/CS651-Servlet_Begin/blob/main/Screenshots/Servlet%20Running%20-%20Locally.PNG)
+
 
